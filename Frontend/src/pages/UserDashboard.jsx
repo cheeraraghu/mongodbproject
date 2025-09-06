@@ -45,7 +45,7 @@ const UserDashboard = ({ user }) => {
   );
 
   return (
-    <div className="min-h-screen bg-gray-50">
+  <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header */}
         <div className="mb-8">
@@ -99,7 +99,7 @@ const UserDashboard = ({ user }) => {
                   <p className="text-gray-600 mb-4">
                     Ready to watch something amazing?
                   </p>
-                  <button className="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700">
+                  <button className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white px-6 py-2 rounded-lg hover:from-blue-600 hover:to-pink-600">
                     Browse Movies
                   </button>
                 </div>
@@ -270,7 +270,7 @@ const BookingCard = ({ booking, isPast = false }) => {
             <div className="flex flex-wrap gap-3">
               <button
                 onClick={handleDownloadTicket}
-                className="flex items-center space-x-2 bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors"
+                className="flex items-center space-x-2 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white px-4 py-2 rounded-lg hover:from-blue-600 hover:to-pink-600 transition-colors"
               >
                 <Download className="h-4 w-4" />
                 <span>Download Ticket</span>

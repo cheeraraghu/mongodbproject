@@ -62,11 +62,11 @@ function App() {
             />
             <Route 
               path="/admin" 
-              element={user?.role === 'admin' ? <AdminDashboard /> : <Navigate to="/login" />} 
+              element={<AdminDashboard />} 
             />
             <Route
               path="/admin/add-movie"
-              element={user?.role === 'admin' ? <AddMovie /> : <Navigate to="/login" />}
+              element={<AddMovie />}
             />
           </Routes>
         </main>

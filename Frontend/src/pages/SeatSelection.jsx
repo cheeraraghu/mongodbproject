@@ -139,7 +139,7 @@ const SeatSelection = ({ user }) => {
                         isOccupied
                           ? 'bg-gray-400 border-gray-400 text-white cursor-not-allowed'
                           : isSelected
-                          ? 'bg-red-500 border-red-500 text-white'
+                          ? 'bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 border-none text-white'
                           : 'bg-purple-100 border-purple-300 text-purple-800 hover:bg-purple-200'
                       }`}
                     >
@@ -232,7 +232,7 @@ const SeatSelection = ({ user }) => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+  <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header */}
         <div className="flex items-center space-x-4 mb-8">
@@ -259,7 +259,7 @@ const SeatSelection = ({ user }) => {
                   <span className="text-sm">Available</span>
                 </div>
                 <div className="flex items-center space-x-2">
-                  <div className="w-4 h-4 bg-red-500 rounded border"></div>
+                  <div className="w-4 h-4 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded border-none"></div>
                   <span className="text-sm">Selected</span>
                 </div>
                 <div className="flex items-center space-x-2">
@@ -326,7 +326,7 @@ const SeatSelection = ({ user }) => {
                   <button
                     onClick={handleProceedToPayment}
                     disabled={loading}
-                    className="w-full bg-red-600 text-white py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors disabled:opacity-50"
+                    className="w-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white py-3 rounded-lg font-semibold hover:from-blue-600 hover:to-pink-600 transition-colors disabled:opacity-50"
                   >
                     {loading ? 'Processing...' : 'Proceed to Payment'}
                   </button>

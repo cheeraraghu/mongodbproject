@@ -229,9 +229,9 @@ const Home = ({ selectedLocation }) => {
   const languages = ['All', 'Telugu', 'Hindi', 'English'];
 
   return (
-    <div className="min-h-screen bg-gray-50">
+  <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
       {/* Hero Banner */}
-      <div className="relative bg-gradient-to-r from-red-600 via-red-700 to-red-800 text-white py-20 overflow-hidden">
+  <div className="relative bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white py-20 overflow-hidden">
         <div className="absolute inset-0 bg-black opacity-10"></div>
         <div className="absolute top-0 left-0 w-full h-full">
           <div className="absolute top-10 left-10 w-32 h-32 bg-white opacity-5 rounded-full animate-pulse"></div>

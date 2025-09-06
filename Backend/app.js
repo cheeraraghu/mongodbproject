@@ -1,6 +1,7 @@
 const express = require('express');
 const morgan = require('morgan');
 const cors = require('cors');
+require('dotenv').config();
 const cookieParser = require('cookie-parser');
 const compression = require('compression');
 const helmet = require('helmet');

@@ -604,7 +604,7 @@ const MovieDetails = ({ selectedLocation, user }) => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+  <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
       {/* Movie Banner */}
       <div className="relative h-96 md:h-[500px] overflow-hidden">
         <img
@@ -657,7 +657,7 @@ const MovieDetails = ({ selectedLocation, user }) => {
                 <div className="flex flex-wrap gap-4">
                   <button
                     onClick={handleBookNow}
-                    className="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors flex items-center space-x-2"
+                    className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 hover:from-blue-600 hover:to-pink-600 text-white px-8 py-3 rounded-lg font-semibold transition-colors flex items-center space-x-2"
                   >
                     <span>{user ? 'Book Tickets' : 'Login to Book'}</span>
                   </button>
@@ -673,7 +673,7 @@ const MovieDetails = ({ selectedLocation, user }) => {
                   <button
                     onClick={() => setIsLiked(!isLiked)}
                     className={`p-3 rounded-lg transition-colors ${
-                      isLiked ? 'bg-red-600 text-white' : 'bg-gray-800 text-white hover:bg-gray-700'
+                      isLiked ? 'bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white' : 'bg-gray-800 text-white hover:bg-gray-700'
                     }`}
                   >
                     <Heart className={`h-5 w-5 ${isLiked ? 'fill-current' : ''}`} />
@@ -812,7 +812,7 @@ const MovieDetails = ({ selectedLocation, user }) => {
                     
                     <button
                       onClick={handleRatingSubmit}
-                      className="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors"
+                      className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white px-6 py-2 rounded-lg hover:from-blue-600 hover:to-pink-600 transition-colors"
                     >
                       Submit Review
                     </button>

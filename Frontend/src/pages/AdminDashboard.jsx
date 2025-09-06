@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Plus, Edit, Trash2, Eye, Film, MapPin, Users, BarChart3 } from 'lucide-react';
 
+
+
 const AdminDashboard = () => {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('overview');
@@ -28,34 +30,14 @@ const AdminDashboard = () => {
     }
   ]);
 
-  const [users, setUsers] = useState([
-    { id: 1, username: 'Rajesh Kumar', password: 'Rajesh@123', email: 'rajesh.kumar@example.com', phone: '9876543210' },
-    { id: 2, username: 'Anita Singh', password: 'Anita@456', email: 'anita.singh@example.com', phone: '9123456789' },
-    { id: 3, username: 'Vikram Patel', password: 'Vikram@789', email: 'vikram.patel@example.com', phone: '9988776655' },
-    { id: 4, username: 'Sneha Sharma', password: 'Sneha@321', email: 'sneha.sharma@example.com', phone: '9871234567' },
-    { id: 5, username: 'Manoj Joshi', password: 'Manoj@654', email: 'manoj.joshi@example.com', phone: '9123987456' },
-    { id: 6, username: 'Pooja Mehta', password: 'Pooja@987', email: 'pooja.mehta@example.com', phone: '9988123456' },
-    { id: 7, username: 'Suresh Reddy', password: 'Suresh@159', email: 'suresh.reddy@example.com', phone: '9876541230' },
-    { id: 8, username: 'Kavita Desai', password: 'Kavita@753', email: 'kavita.desai@example.com', phone: '9123678459' },
-    { id: 9, username: 'Manish Gupta', password: 'Manish@852', email: 'manish.gupta@example.com', phone: '9987456123' },
-    { id: 10, username: 'Neha Verma', password: 'Neha@456', email: 'neha.verma@example.com', phone: '9876547890' }
-  ]);
-
-  const stats = {
-    totalMovies: movies.length,
-    totalBookings: 1247,
-    totalRevenue: 500000, // Example revenue
-    activeUsers: users.length // Assuming all users are active for this example
-  };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       {/* Header */}
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Admin Dashboard</h1>
-        <p className="text-gray-600">Manage movies, theaters, and bookings</p>
+        <h1 className="text-3xl font-bold text-purple-700 mb-2">Admin Dashboard</h1>
+        <p className="text-purple-500">Manage movies, theaters, and bookings</p>
       </div>
-
       {/* Tabs */}
       <div className="border-b border-gray-200 mb-8">
         <nav className="flex space-x-8">
@@ -70,8 +52,8 @@ const AdminDashboard = () => {
               onClick={() => setActiveTab(tab.id)}
               className={`flex items-center space-x-2 py-4 border-b-2 font-medium text-sm transition-colors ${
                 activeTab === tab.id
-                  ? 'border-red-600 text-red-600'
-                  : 'border-transparent text-gray-500 hover:text-gray-700'
+                  ? 'border-purple-600 text-purple-600'
+                  : 'border-transparent text-gray-500 hover:text-purple-500'
               }`}
             >
               <tab.icon className="h-4 w-4" />
@@ -86,14 +68,14 @@ const AdminDashboard = () => {
         <div className="space-y-8">
           {/* Stats Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-white rounded-lg shadow-sm p-6">
+            <div className="bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100 rounded-lg shadow-md p-6 transition-all duration-300">
               <div className="flex items-center">
                 <div className="flex-shrink-0">
-                  <Film className="h-8 w-8 text-blue-600" />
+                  <Film className="h-8 w-8 text-blue-500" />
                 </div>
                 <div className="ml-4">
-                  <p className="text-sm font-medium text-gray-600">Total Movies</p>
-                  <p className="text-2xl font-semibold text-gray-900">{stats.totalMovies}</p>
+                  <p className="text-sm font-medium text-purple-500">Total Movies</p>
+                  <p className="text-2xl font-semibold text-purple-700">{stats.totalMovies}</p>
                 </div>
               </div>
             </div>
@@ -101,11 +83,11 @@ const AdminDashboard = () => {
             <div className="bg-white rounded-lg shadow-sm p-6">
               <div className="flex items-center">
                 <div className="flex-shrink-0">
-                  <Users className="h-8 w-8 text-green-600" />
+                  <Users className="h-8 w-8 text-pink-500" />
                 </div>
                 <div className="ml-4">
-                  <p className="text-sm font-medium text-gray-600">Total Bookings</p>
-                  <p className="text-2xl font-semibold text-gray-900">{stats.totalBookings}</p>
+                  <p className="text-sm font-medium text-purple-500">Total Bookings</p>
+                  <p className="text-2xl font-semibold text-purple-700">{stats.totalBookings}</p>
                 </div>
               </div>
             </div>
@@ -113,11 +95,11 @@ const AdminDashboard = () => {
             <div className="bg-white rounded-lg shadow-sm p-6">
               <div className="flex items-center">
                 <div className="flex-shrink-0">
-                  <BarChart3 className="h-8 w-8 text-purple-600" />
+                  <BarChart3 className="h-8 w-8 text-purple-500" />
                 </div>
                 <div className="ml-4">
-                  <p className="text-sm font-medium text-gray-600">Total Revenue</p>
-                  <p className="text-2xl font-semibold text-gray-900">₹{stats.totalRevenue.toLocaleString()}</p>
+                  <p className="text-sm font-medium text-purple-500">Total Revenue</p>
+                  <p className="text-2xl font-semibold text-purple-700">{stats.totalRevenue.toLocaleString()}</p>
                 </div>
               </div>
             </div>
@@ -125,11 +107,11 @@ const AdminDashboard = () => {
             <div className="bg-white rounded-lg shadow-sm p-6">
               <div className="flex items-center">
                 <div className="flex-shrink-0">
-                  <Users className="h-8 w-8 text-red-600" />
+                  <Users className="h-8 w-8 text-blue-500" />
                 </div>
                 <div className="ml-4">
-                  <p className="text-sm font-medium text-gray-600">Active Users</p>
-                  <p className="text-2xl font-semibold text-gray-900">{stats.activeUsers}</p>
+                  <p className="text-sm font-medium text-purple-500">Active Users</p>
+                  <p className="text-2xl font-semibold text-purple-700">{stats.activeUsers}</p>
                 </div>
               </div>
             </div>
@@ -137,25 +119,25 @@ const AdminDashboard = () => {
 
           {/* Recent Activity */}
           <div className="bg-white rounded-lg shadow-sm">
-            <div className="px-6 py-4 border-b border-gray-200">
-              <h3 className="text-lg font-semibold">Recent Activity</h3>
+            <div className="px-6 py-4 border-b border-purple-200">
+              <h3 className="text-lg font-semibold text-purple-700">Recent Activity</h3>
             </div>
             <div className="p-6">
               <div className="space-y-4">
                 <div className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                  <span className="text-sm">New movie "Paradha" added to the system</span>
-                  <span className="text-xs text-gray-500">2 hours ago</span>
+                  <div className="w-2 h-2 bg-pink-500 rounded-full"></div>
+                  <span className="text-sm text-purple-700">New movie "Paradha" added to the system</span>
+                  <span className="text-xs text-purple-400">2 hours ago</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                  <span className="text-sm">125 tickets booked for "Oh Bhama Ayyo Rama"</span>
-                  <span className="text-xs text-gray-500">4 hours ago</span>
+                  <span className="text-sm text-purple-700">125 tickets booked for "Oh Bhama Ayyo Rama"</span>
+                  <span className="text-xs text-purple-400">4 hours ago</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-yellow-500 rounded-full"></div>
-                  <span className="text-sm">New theater "PVR Guntur" added</span>
-                  <span className="text-xs text-gray-500">1 day ago</span>
+                  <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                  <span className="text-sm text-purple-700">New theater "PVR Guntur" added</span>
+                  <span className="text-xs text-purple-400">1 day ago</span>
                 </div>
               </div>
             </div>
@@ -167,10 +149,10 @@ const AdminDashboard = () => {
         <div className="space-y-6">
           {/* Header Actions */}
           <div className="flex justify-between items-center">
-            <h2 className="text-2xl font-semibold">Movie Management</h2>
+            <h2 className="text-2xl font-semibold text-purple-700">Movie Management</h2>
             <button
               onClick={() => navigate('/admin/add-movie')}
-              className="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors flex items-center space-x-2"
+              className="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-4 py-2 rounded-lg hover:from-purple-600 hover:to-pink-500 transition-all duration-300 shadow font-semibold flex items-center space-x-2"
             >
               <Plus className="h-4 w-4" />
               <span>Add Movie</span>
@@ -179,10 +161,10 @@ const AdminDashboard = () => {
 
           {/* Movies Table */}
           <div className="bg-white rounded-lg shadow-sm overflow-hidden">
-            <table className="min-w-full divide-y divide-gray-200">
-              <thead className="bg-gray-50">
+            <table className="min-w-full divide-y divide-purple-200">
+              <thead className="bg-gradient-to-r from-blue-50 via-purple-50 to-pink-50">
                 <tr>
-                  <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
+                  <th className="px-6 py-3 text-left text-xs font-medium text-purple-500 uppercase tracking-wider">
                     Movie
                   </th>
                   <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
@@ -207,37 +189,37 @@ const AdminDashboard = () => {
                   <tr key={movie.id}>
                     <td className="px-6 py-4 whitespace-nowrap">
                       <div>
-                        <div className="text-sm font-medium text-gray-900">{movie.title}</div>
-                        <div className="text-sm text-gray-500">{movie.duration}</div>
+                        <div className="text-sm font-medium text-purple-700">{movie.title}</div>
+                        <div className="text-sm text-purple-400">{movie.duration}</div>
                       </div>
                     </td>
-                    <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                    <td className="px-6 py-4 whitespace-nowrap text-sm text-purple-700">
                       {movie.genre}
                     </td>
-                    <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                    <td className="px-6 py-4 whitespace-nowrap text-sm text-purple-700">
                       {movie.language}
                     </td>
-                    <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                    <td className="px-6 py-4 whitespace-nowrap text-sm text-purple-700">
                       {movie.rating}/5
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap">
                       <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
                         movie.status === 'active' 
-                          ? 'bg-green-100 text-green-800'
-                          : 'bg-red-100 text-red-800'
+                          ? 'bg-blue-100 text-blue-800'
+                          : 'bg-pink-100 text-pink-800'
                       }`}>
                         {movie.status}
                       </span>
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap text-sm font-medium">
                       <div className="flex space-x-2">
-                        <button className="text-blue-600 hover:text-blue-900">
+                        <button className="text-blue-500 hover:text-purple-700 transition-all duration-300">
                           <Eye className="h-4 w-4" />
                         </button>
-                        <button className="text-green-600 hover:text-green-900">
+                        <button className="text-purple-500 hover:text-pink-500 transition-all duration-300">
                           <Edit className="h-4 w-4" />
                         </button>
-                        <button className="text-red-600 hover:text-red-900">
+                        <button className="text-pink-500 hover:text-blue-500 transition-all duration-300">
                           <Trash2 className="h-4 w-4" />
                         </button>
                       </div>

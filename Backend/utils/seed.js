@@ -33,10 +33,10 @@ const seedDB = async () => {
     // Create admin user
     const adminUser = await User.create({
       name: 'Admin User',
-      email: 'admin@imovieshow.com',
+      email: process.env.ADMIN_EMAIL || 'admin@imovieshow.com',
       phone: '+1234567890',
-      password: 'admin123',
-      passwordConfirm: 'admin123',
+      password: process.env.ADMIN_PASSWORD || 'admin123',
+      passwordConfirm: process.env.ADMIN_PASSWORD || 'admin123',
       role: 'admin'
     });
 
@@ -169,8 +169,8 @@ const seedDB = async () => {
 
     console.log('✅ Database seeded successfully!');
     console.log('Admin credentials:');
-    console.log('Email: admin@imovieshow.com');
-    console.log('Password: admin123');
+  console.log(`Email: ${process.env.ADMIN_EMAIL || 'admin@imovieshow.com'}`);
+  console.log(`Password: ${process.env.ADMIN_PASSWORD || 'admin123'}`);
     console.log('');
     console.log('User credentials:');
     console.log('Email: john@example.com');
